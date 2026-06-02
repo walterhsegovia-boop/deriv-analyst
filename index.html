@@ -3070,7 +3070,7 @@ async function askClaude() {
 
   try {
     const prompt = buildClaudePrompt(ctx);
-    const response = await fetch('https://api.anthropic.com/v1/messages', {
+    const response = await fetch('http://localhost:8765', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
